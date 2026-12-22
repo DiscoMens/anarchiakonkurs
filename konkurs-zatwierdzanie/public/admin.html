@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Administratora – Konkurs</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="card card--wide">
+    <h1>Panel Administratora</h1>
+    <p class="subtitle">
+      Zatwierdzaj oczekujące zgłoszenia – system wygeneruje jednorazowy kod 6-cyfrowy i natychmiast powiadomi użytkownika.
+    </p>
+
+    <div class="field">
+      <label for="admin-token">Klucz administratora (x-admin-token)</label>
+      <div class="row">
+        <input
+          id="admin-token"
+          type="password"
+          value="admin-tajny-klucz-123"
+          autocomplete="off"
+        />
+        <button id="btn-load" type="button">Połącz i odśwież</button>
+      </div>
+    </div>
+
+    <p id="admin-error" class="error-text hidden"></p>
+    <p id="admin-info" class="success-text hidden"></p>
+
+    <div id="entries-list"></div>
+
+    <p class="footer-link">
+      <a href="/">Powrót na stronę konkursu</a>
+    </p>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/admin.js"></script>
+</body>
+</html>

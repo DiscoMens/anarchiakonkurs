@@ -1,0 +1,18 @@
+{
+  "name": "konkurs-zatwierdzanie",
+  "version": "1.0.0",
+  "description": "System zatwierdzania uczestnictwa w konkursie (Express + Socket.io + jednorazowe kody sesyjne)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/e2e.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "nick": "Mordanieszklanka",
+    "discord": "4234234",
+    "operator": "plus",
+    "telefon": "+48534232323",
+    "odpowiedz": "23434w253454534",
+    "data": "2026-12-07T20:50:11.430Z",
+    "token": "3d9c1ae1-4f4e-4820-ace1-ddec8952de60",
+    "status": "accepted",
+    "step": "accepted",
+    "kod1Hint": "Wpisz Kod 1, który otrzymałeś, i wyślij go do potwierdzenia przez administratora.",
+    "kod1User": "hhvvj",
+    "kod2Hint": "Wpisz Kod 2, który otrzymałeś, aby zakończyć weryfikację zgłoszenia.",
+    "kod2User": "7867878"
+  }
+]

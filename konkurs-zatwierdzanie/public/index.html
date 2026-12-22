@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konkurs – Weź udział</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Konkurs</h1>
+    <p class="subtitle">
+      Zgłoś swój udział, aby otrzymać indywidualny 6-cyfrowy kod po weryfikacji przez administratora.
+    </p>
+
+    <!-- Krok 1: Formularz zgłoszenia -->
+    <section id="view-join">
+      <div class="field">
+        <label for="participant-name">Twój nick / imię</label>
+        <input
+          id="participant-name"
+          type="text"
+          placeholder="Np. Gracz123"
+          maxlength="50"
+          autocomplete="off"
+        />
+      </div>
+      <button id="btn-join" type="button">Weź udział</button>
+      <p id="join-error" class="error-text hidden"></p>
+    </section>
+
+    <!-- Krok 2: Ekran oczekiwania -->
+    <section id="view-waiting" class="status-box status-box--waiting hidden">
+      <div class="spinner" aria-hidden="true"></div>
+      <span class="badge badge--pending">Status: oczekujące</span>
+      <p style="margin: 12px 0 6px; font-weight: 600;">
+        Weryfikacja zgłoszenia trwa od 1 do 5 minut. Nie zamykaj tej strony.
+      </p>
+      <p class="muted" id="waiting-meta"></p>
+    </section>
+
+    <!-- Krok 3: Po akceptacji przez administratora -->
+    <section id="view-accepted" class="status-box status-box--accepted hidden">
+      <span class="badge badge--accepted">Zgłoszenie zaakceptowane</span>
+      <h2 style="margin: 12px 0 4px; font-size: 1.2rem;">Zgłoszenie zaakceptowane</h2>
+      <p class="muted" style="margin: 0;">
+        Twój jednorazowy, 6-cyfrowy kod przypisany do tej sesji:
+      </p>
+      <div id="received-code" class="code-display">------</div>
+      <p id="code-ttl" class="muted"></p>
+
+      <div id="verify-box" style="margin-top: 16px;">
+        <div class="field">
+          <label for="verify-code-input">Potwierdź udział kodem (jednorazowe użycie)</label>
+          <div class="row">
+            <input
+              id="verify-code-input"
+              type="text"
+              inputmode="numeric"
+              maxlength="6"
+              placeholder="Wpisz 6 cyfr"
+            />
+            <button id="btn-verify" type="button">Potwierdź kod</button>
+          </div>
+        </div>
+        <p id="verify-feedback" class="hidden"></p>
+      </div>
+    </section>
+
+    <p class="footer-link">
+      Panel administratora (do testów): <a href="/admin.html">/admin.html</a>
+    </p>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
